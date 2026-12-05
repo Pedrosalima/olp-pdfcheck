@@ -1,0 +1,773 @@
+english	portuguese	note
+conjunct	conjuntando	masculino
+disjunct	disjuntando	masculino
+disjoint	disjunto	«disjunto» só para disjoint
+power set	conjunto potência	«conjunto das partes» só quando se menciona o nome
+injective	injetora	
+surjective	sobrejetora	
+bijective	bijetora	
+Open Logic Project	Projeto Open Logic	
+proof (argumento por extenso)	prova	o token proof imprime «derivação»
+prove (por extenso)	provar	
+provable (prosa)	demonstrável	
+provability (prosa)	demonstrabilidade	
+entails	é consequência de	nunca «acarreta» nem «implica»
+entailment	consequência	
+truth table	tabela de verdade	
+frame	quadro	masculino
+Kripke frame	quadro de Kripke	
+temporal frame	quadro temporal	
+frame completeness	completude de quadros	
+frame property	propriedade de quadros	
+many-valued	polivalente	
+two-valued	bivalente	
+three-valued	trivalente	
+n-valued	$n$-valente	
+infinite-valued	de infinitos valores	
+many-valued logic	lógica polivalente	
+truth-functional	verofuncional	
+membership	pertença	relação de pertença, predicado de pertença
+well-ordering	boa ordenação	
+well-ordered	bem ordenado	
+well-order (verbo)	bem ordenar	
+ordering	ordenação	
+order	ordem	
+successor function	função sucessora	
+predecessor function	função predecessora	
+successor operation	operação sucessora	
+least	menor	
+smallest	menor	
+minimal	minimal	
+minimum	mínimo	
+greatest	maior	
+maximal	maximal	
+maximum	máximo	
+upper bound	cota superior	nunca «majorante»
+least upper bound	menor cota superior	
+supremum	supremo	
+lower bound	cota inferior	
+greatest lower bound	maior cota inferior	
+infimum	ínfimo	
+converse	conversa	«a conversa», «relação conversa»; nunca «recíproca»
+conversely	conversamente	
+contrapositive	contrapositiva	
+contraposition	contraposição	
+inverse	inversa	
+statement	afirmação	«enunciado» só para o enunciado de um teorema
+assertion	asserção	
+claim (nome)	alegação	«Alegação 1»
+claim (verbo); we claim that	alegar; alegamos que	
+assumption (derivação, tableau, teorema)	hipótese	
+assumption (raciocínio corrente)	suposição	
+assume	supor	nunca «assumir»
+suppose	supor	
+justification	justificação	
+triple	tripla	
+quadruple	quádrupla	
+head (máquina de Turing)	cabeçote	
+tape head	cabeçote da fita	
+closure	fecho	«fechamento» só para o ato de fechar um ramo de tableau
+closing (de um ramo)	fechamento	
+map	mapa	
+mapping	mapeamento	
+X-theoretic	X-teorético(a)	com hífen e concordância; advérbio «-teoreticamente»
+proof-theoretic	prova-teorético	
+set-theoretic	conjunto-teorético	
+model-theoretic	modelo-teorético	
+number-theoretic	número-teorético	
+proof theory	teoria da prova	só onde o inglês diz proof theory
+space-filling curve	curva de preenchimento de espaço	
+designated value	valor designado	
+counterfactual	contrafactual	
+tense logic	lógica dos tempos verbais	
+back-and-forth	vai-e-vem	
+partial computable function	função parcial computável	
+β-reduction	$\beta$-redução	gregas prefixadas
+α-conversion	$\alpha$-conversão	
+η-reduction	$\eta$-redução	
+β-equivalence	$\beta$-equivalência	
+β-normal	$\beta$-normal	
+reductum	reductum	
+reduct	reduto	
+many-one reducible	redutível muitos-para-um	
+one-one reducible	redutível um-para-um	
+unbounded search	busca ilimitada	
+proof search	busca de provas	
+cut rank	posto de corte	
+height-preserving (token hp)	hp	
+diamond property	propriedade do diamante	
+fuzzy	difusa	
+fuzzy logic	lógica difusa	
+logic of nonsense	lógica do sem-sentido	
+actual world	mundo atual	
+BCE; B.C.	a.C.	
+eventually	eventualmente	em todas as ocorrências
+Axiomatic \usetoken{P}{derivation} (título)	\usetoken{P}{derivation} Axiomáticas	imprime «Derivações Axiomáticas»
+!!{identity}	predicado de identidade	masculino
+!!{operator}	operador lógico	
+\ran	Im(f)	
+\setrank	posto	
+countable (por extenso)	contável	
+uncountable (por extenso)	incontável	
+countably infinite (por extenso)	infinito contável	
+CH	CH	nome por extenso em português
+GCH	GCH	
+ZFC	ZFC	
+FOL	FOL	
+SOL	SOL	
+HOL	HOL	
+\PL (rótulo das derivações modais)	OOL	«lógica de ordem 0»
+US	EUA	
+USSR	URSS	
+UK	Reino Unido	
+WWI	Primeira Guerra Mundial	
+PhD	PhD	
+Mr.	Sr.	
+NB	N.B.	
+20th century	século XX	
+viz.; namely	a saber	
+r.e.	r.e.	
+Taut	Taut	
+Elim	Elim	
+i.e.	i.e.	
+that is	isto é	
+e.g.	p.ex.	
+for example; for instance	por exemplo	
+iff	sse	
+if and only if	se, e somente se,	
+etc.	etc.	
+cf.	cf.	
+A.D.; CE	d.C.	
+ca.; c. (datas)	c.	
+Fig.	Fig.	
+Hyp. (rótulo)	Hip.	
+c.e.	c.e.	
+l.u.b.	sup	
+g.l.b.	inf	
+o.k.	o.k.	
+inductive hypothesis	hipótese indutiva	espelha o inglês
+induction hypothesis	hipótese de indução	espelha o inglês
+induction on	indução sobre	
+topmost	mais acima	
+bottom-most	mais abaixo	
+at the top	no topo	
+unpack	desempacotar	
+unfold	desdobrar	
+on input	na entrada	
+settle	resolver	
+returns (função, programa)	devolve	
+compute	computar	
+calculate	calcular	
+range (de função)	imagem	
+codomain	contradomínio	
+image	imagem	
+well-order (nome)	boa ordem	
+linear order	ordem linear	
+linear ordering	ordenação linear	
+bound (nome)	cota	
+limit	limite	
+stage	estágio	
+step	passo	
+n-place	de $n$ lugares	
+n-ary	$n$-ário	
+sort	sorte	
+many-sorted	polissortida	«lógica polissortida»
+sorted	sortido(a)	«quantificador sortido»
+countability	o caráter contável	
+uncountability	o caráter incontável	
+enumerability	enumerabilidade	
+future contingent	futuro contingente	pl. futuros contingentes
+Even Machine	máquina par	
+anti-symmetric	antissimétrica	
+one-way infinite	infinita em uma direção	
+predecessor	predecessor	
+vindicate	legitimar	
+blank (fita)	branco	
+endpoints	extremos	
+tag	tag	
+Proof sketch	Esboço de prova	
+Proof skeleton	Esqueleto da prova	
+conclusion sequent	sequente de conclusão	
+deductively closed	dedutivamente fechado	
+non-standard	não padrão	
+run	executar	
+surrogate	substituto	
+graph (de uma função)	gráfico	
+graph (vértices e arestas)	grafo	
+framework	arcabouço	
+converse well-founded	conversamente bem fundada	
+read/write head	cabeçote de leitura/escrita	
+read-write head	cabeçote de leitura-escrita	
+!!{predicate}	símbolo de predicado	
+!!{denumerable}	infinito enumerável	livros que o substituem: infinito contável
+actually	na verdade	
+in fact	de fato	
+obviously	obviamente	
+clearly	claramente	
+evidently	evidentemente	
+follows from	segue de	
+it follows that	segue-se que	
+Note that	Note que	
+as required	como requerido	
+as desired	como desejado	
+left as an exercise	deixado como exercício	
+AS (regra, livro SPT)	HIP	
+IP (regra, livro SPT)	PI	
+X (regra, livro SPT)	X	
+!!{argument}	argumento	pl. argumentos; artigo indefinido: um
+!!{axiomatizability}	axiomatizabilidade	pl. axiomatizabilidades; artigo indefinido: uma
+!!{axiomatizable}	axiomatizável	pl. axiomatizáveis
+!!{axiomatized}	axiomatizado	pl. axiomatizados
+!!{biconditional}	bicondicional	pl. bicondicionais; artigo indefinido: um
+!!{bijection}	bijeção	pl. bijeções; artigo indefinido: uma
+!!{bijective}	bijetora	pl. bijetoras
+!!{c.e.}	c.e.\@	pl. c.e.\@
+!!{colorC}	vermelho	pl. vermelhos; artigo indefinido: um
+!!{colorD}	azul	pl. azuis; artigo indefinido: um
+!!{colorE}	verde	pl. verdes; artigo indefinido: um
+!!{complete}	completo	pl. completos
+!!{computably enumerable}	computavelmente enumerável	pl. computavelmente enumeráveis
+!!{conditional}	condicional	pl. condicionais; artigo indefinido: um
+!!{constant}	símbolo de constante	pl. símbolos de constante; artigo indefinido: um
+!!{decidable}	decidível	pl. decidíveis
+!!{depth}	profundidade	pl. profundidades; artigo indefinido: uma
+!!{derivability}	derivabilidade	pl. derivabilidades; artigo indefinido: uma
+!!{derivable}	derivável	pl. deriváveis
+!!{derivation}	derivação	pl. derivações; artigo indefinido: uma
+!!{derive}	deriva	pl. derivam
+!!{discharge}	descarrega	pl. descarregam
+!!{discharged}	descarregada	pl. descarregadas
+!!{domain}	domínio	pl. domínios; artigo indefinido: um
+!!{element}	elemento	pl. elementos; artigo indefinido: um
+!!{elimination}	eliminação	pl. eliminações; artigo indefinido: uma
+!!{enumerable}	enumerável	pl. enumeráveis
+!!{falsity}	falsidade	pl. falsidades; artigo indefinido: uma
+!!{formula}	fórmula	pl. fórmulas; artigo indefinido: uma
+!!{free for}	livre para	pl. livres para
+!!{function}	símbolo de função	pl. símbolos de função; artigo indefinido: um
+!!{height}	altura	pl. alturas; artigo indefinido: uma
+!!{hp}	hp	pl. hp
+!!{injection}	injeção	pl. injeções; artigo indefinido: uma
+!!{injective}	injetora	pl. injetoras
+!!{introduction}	introdução	pl. introduções; artigo indefinido: uma
+!!{lambda definable}	\ensuremath{\lambda}-definível	pl. \ensuremath{\lambda}-definíveis
+!!{lambda define}	\ensuremath{\lambda}-define	pl. \ensuremath{\lambda}-definem
+!!{lambda defined}	\ensuremath{\lambda}-definido	pl. \ensuremath{\lambda}-definidos
+!!{language}	linguagem	pl. linguagens; artigo indefinido: uma
+!!{main operator}	operador principal	pl. operadores principais; artigo indefinido: um
+!!{nonderivability}	não derivabilidade	pl. não derivabilidades; artigo indefinido: uma
+!!{nonenumerable}	não enumerável	pl. não enumeráveis
+!!{nonprovability}	não derivabilidade	pl. não derivabilidades; artigo indefinido: uma
+!!{parameter}	parâmetro	pl. parâmetros; artigo indefinido: um
+!!{proof}	derivação	pl. derivações; artigo indefinido: uma
+!!{propositional variable}	variável proposicional	pl. variáveis proposicionais; artigo indefinido: uma
+!!{provability}	derivabilidade	pl. derivabilidades; artigo indefinido: uma
+!!{provable}	derivável	pl. deriváveis
+!!{prove}	deriva	pl. derivam
+!!{proving}	derivando	pl. derivando
+!!{relational model}	modelo relacional	pl. modelos relacionais; artigo indefinido: um
+!!{representable}	representável	pl. representáveis
+!!{represents}	representa	pl. representam
+!!{sentence}	sentença	pl. sentenças; artigo indefinido: uma
+!!{signed formula}	fórmula assinada	pl. fórmulas assinadas; artigo indefinido: uma
+!!{structure}	estrutura	pl. estruturas; artigo indefinido: uma
+!!{subformula}	subfórmula	pl. subfórmulas; artigo indefinido: uma
+!!{surjection}	sobrejeção	pl. sobrejeções; artigo indefinido: uma
+!!{surjective}	sobrejetora	pl. sobrejetoras
+!!{tableau}	tableau	pl. tableaux; artigo indefinido: um
+!!{truth}	verdade	pl. verdades; artigo indefinido: uma
+!!{undischarged}	não descarregada	pl. não descarregadas
+!!{valuation}	valoração	pl. valorações; artigo indefinido: uma
+!!{value}	valor	pl. valores; artigo indefinido: um
+!!{variable}	variável	pl. variáveis; artigo indefinido: uma
+!!{denumerable} (livro SLC)	infinito contável	pl. infinitos contáveis
+!!{enumerable} (livro SLC)	contável	pl. contáveis
+!!{nonenumerable} (livro SLC)	incontável	pl. incontáveis
+!!{denumerable} (livro ST)	infinito contável	pl. infinitos contáveis
+!!{element} (livro ST)	membro	pl. membros
+!!{enumerable} (livro ST)	contável	pl. contáveis
+!!{nonenumerable} (livro ST)	incontável	pl. incontáveis
+Comprehension	Compreensão	
+Forth / Back (cláusulas)	Ida / Volta	
+Foundation (axioma)	Fundação	
+Regularity (axioma)	Regularidade	
+Separation (axioma)	Separação	
+antecedent	antecedente	
+arity	aridade	
+bound variable / occurrence	ligada	
+bounded	limitado	
+branch (de árvore/tableau)	ramo	
+by hypothesis	por hipótese	
+characteristic function	função característica	
+closed under	fechado sob	
+completeness	completude	
+connective	conectivo	
+countermodel	contramodelo	
+cut-free	sem corte	
+decide	decidir	
+dense	denso	
+eigenvariable	variável própria	
+end-sequent	sequente final	
+equinumerous	equinumeroso	
+establish	estabelecer	
+exchange (regra estrutural)	troca	
+for example	por exemplo	
+for instance	por exemplo	
+graph (de função)	gráfico	
+graph (vértices)	grafo	
+halting problem	problema da parada	
+halting set / self-halting set	conjunto de (auto)parada	
+halts / halting	parar / parada	
+in other words	em outras palavras	
+in particular	em particular	
+in the same way	da mesma forma	
+initial segment	segmento inicial	
+initial sequent	sequente inicial	
+instance	instância	
+justify	justificar	
+leaf	folha	
+list	lista	
+maximally consistent	maximamente consistente	
+node	nó	
+partition	partição	
+path	caminho	
+premise	premissa	
+prenex	prenexa	
+restriction	restrição / restrito	
+root	raiz	
+satisfiable	satisfatível	
+scanning (máquina de Turing)	examinando	
+schema	esquema	
+scope	escopo	
+sequence	sequência	
+singleton	conjunto unitário	
+solve	resolver / solúvel	
+sound	correto	
+soundness	correção	
+square (de fita)	quadrado	
+start state / initial state	estado inicial	
+string	cadeia	
+strong induction	indução forte	
+substitution	substituição / substituir	
+succedent	sucedente	
+such that	tal que	
+tip (de ramo)	ponta	
+truth value	valor de verdade	
+tuple	tupla	
+urelement	urelemento	
+variable assignment	atribuição de variáveis	
+weakening	enfraquecimento	
+well-formed	bem formado	
+without loss of generality	sem perda de generalidade	
+witness	testemunha	
+redex	redex	
+contractum	contractum	
+prove	provar	
+provability predicate	predicado de demonstrabilidade	
+to compute	computar	
+unique readability	leitura única	
+eigenvariable condition	condição de variável própria	
+branch	ramo	
+standard model	modelo padrão	
+pairing function	função de emparelhamento	
+array	matriz	
+finitely many	um número finito de	
+hint	dica	
+Truth Lemma	Lema da Verdade	
+accessibility relation	relação de acessibilidade	
+euclidean	euclidiana	
+serial	serial	
+necessitation	necessitação	
+filtration	filtração	
+finite model property	propriedade do modelo finito	
+bisimulation	bissimulação	
+common knowledge	conhecimento comum	
+public announcement logic	lógica de anúncios públicos	
+sphere model	modelo de esferas	
+strict conditional	condicional estrito	
+material conditional	condicional material	
+logic of paradox	lógica do paradoxo	
+paraconsistent	paraconsistente	
+fixed-point lemma	lema do ponto fixo	
+first incompleteness theorem	primeiro teorema da incompletude	
+second incompleteness theorem	segundo teorema da incompletude	
+undefinability of truth	indefinibilidade da verdade	
+true arithmetic	aritmética verdadeira	
+primitive recursive	recursiva primitiva	
+course-of-values recursion	recursão por curso de valores	
+bounded minimization	minimização limitada	
+reducibility	redutibilidade	
+semi-decidable	semidecidível	
+Church numeral	numeral de Church	
+normal form	forma normal	
+combinator	combinador	
+elementarily equivalent	elementarmente equivalente	
+partial isomorphism	isomorfismo parcial	
+quantifier rank	posto de quantificadores	
+interpolant	interpolante	
+overspill	transbordamento	
+cut elimination	eliminação do corte	
+midsequent	sequente médio	
+proof term	termo de prova	
+propositions as types	proposições como tipos	
+multiset	multiconjunto	
+fairness	equidade	
+model	modelo	
+theory	teoria	
+interpretation	interpretação	
+satisfaction	satisfação	
+consequence	consequência	
+consistent	consistente	
+inconsistent	inconsistente	
+valid	válido	
+invalid	inválido	
+unsatisfiable	insatisfatível	
+tautology	tautologia	
+contradiction	contradição	
+contingent	contingente	
+logical truth	verdade lógica	
+logical consequence	consequência lógica	
+logical equivalence	equivalência lógica	
+logical necessity	necessidade lógica	
+free variable	variável livre	
+bound variable	variável ligada	
+assignment	atribuição	
+truth function	função de verdade	
+Turing machine	máquina de Turing	
+computable	computável	
+computability	computabilidade	
+undecidable	indecidível	
+unsolvable	insolúvel	
+decision problem	problema da decisão	
+member	membro	
+subset	subconjunto	
+union	união	
+intersection	interseção	
+Cartesian product	produto cartesiano	
+relation	relação	
+function symbol	símbolo de função	
+composition	composição	
+partial function	função parcial	
+total function	função total	
+isomorphic	isomorfo	
+isomorphism	isomorfismo	
+homomorphism	homomorfismo	
+embedding	imersão	
+automorphism	automorfismo	
+order type	tipo de ordem	
+well-founded	bem fundada	
+well-foundedness	bem fundação	
+transitive	transitiva	
+reflexive	reflexiva	
+symmetric	simétrica	
+asymmetric	assimétrica	
+equivalence relation	relação de equivalência	
+equivalence class	classe de equivalência	
+equivalence	equivalência	
+partial order	ordem parcial	
+strict order	ordem estrita	
+preorder	pré-ordem	
+tree	árvore	
+graph	grafo	
+component	componente	
+parent	pai	
+ancestor	ancestral	
+successor	sucessor	
+immediate predecessor	predecessor imediato	
+least element	menor elemento	
+greatest element	maior elemento	
+sequent	sequente	
+sequent calculus	cálculo de sequentes	
+natural deduction	dedução natural	
+axiom	axioma	
+rule	regra	
+inference rule	regra de inferência	
+structural rule	regra estrutural	
+logical rule	regra lógica	
+quantifier rule	regra de quantificador	
+propositional rule	regra proposicional	
+non-logical symbol	símbolo não lógico	
+signature	assinatura	
+alphabet	alfabeto	
+term	termo	
+atomic formula	fórmula atômica	
+universal quantifier	quantificador universal	
+existential quantifier	quantificador existencial	
+negation	negação	
+conjunction	conjunção	
+disjunction	disjunção	
+universal instantiation	instanciação universal	
+modus ponens	modus ponens	
+reductio	redução ao absurdo	
+proof by contradiction	prova por contradição	
+proof by cases	prova por casos	
+induction	indução	
+structural induction	indução estrutural	
+recursive definition	definição recursiva	
+inductive definition	definição indutiva	
+base case	caso base	
+induction step	passo de indução	
+compactness	compacidade	
+Church-Turing thesis	tese de Church-Turing	
+universal Turing machine	máquina de Turing universal	
+configuration	configuração	
+computation	computação	
+halting state	estado de parada	
+tape	fita	
+state	estado	
+transition function	função de transição	
+instruction	instrução	
+program	programa	
+code	código	
+encoding	codificação	
+decoding	decodificação	
+representation	representação	
+recursive	recursiva	
+partial recursive	recursiva parcial	
+total recursive	recursiva total	
+recursive function	função recursiva	
+recursive set	conjunto recursivo	
+diagonalization	diagonalização	
+diagonal argument	argumento diagonal	
+cantor's theorem	teorema de Cantor	
+enumeration	enumeração	
+uncountable set	conjunto incontável	
+finite	finito	
+infinite	infinito	
+cardinality	cardinalidade	
+natural number	número natural	
+integer	inteiro	
+rational number	número racional	
+real number	número real	
+ordered pair	par ordenado	
+extensionality	extensionalidade	
+extension	extensão	
+property	propriedade	
+object	objeto	
+individual	indivíduo	
+entity	entidade	
+existence	existência	
+uniqueness	unicidade	
+name	nome	
+reference	referência	
+meaning	significado	
+sense	sentido	
+extensional	extensional	
+intensional	intensional	
+context	contexto	
+use	uso	
+mention	menção	
+syntax	sintaxe	
+semantics	semântica	
+model theory	teoria dos modelos	
+metalogic	metalógica	
+logic	lógica	
+formal logic	lógica formal	
+mathematical logic	lógica matemática	
+philosophical logic	lógica filosófica	
+classical logic	lógica clássica	
+non-classical logic	lógica não clássica	
+intuitionistic logic	lógica intuicionista	
+modal logic	lógica modal	
+second-order logic	lógica de segunda ordem	
+higher-order logic	lógica de ordem superior	
+first-order logic	lógica de primeira ordem	
+propositional logic	lógica proposicional	
+predicate logic	lógica de predicados	
+quantificational logic	lógica quantificacional	
+free logic	lógica livre	
+non-standard model	modelo não padrão	
+canonical model	modelo canônico	
+Henkin expansion	expansão de Henkin	
+Skolem normal form	forma normal de Skolem	
+clause	cláusula	
+literal	literal	
+resolution	resolução	
+refutation	refutação	
+substitution instance	instância de substituição	
+uniform substitution	substituição uniforme	
+simultaneous substitution	substituição simultânea	
+capture	captura	
+beta-reduction	beta-redução	
+lambda abstraction	abstração lambda	
+lambda term	termo lambda	
+lambda calculus	cálculo lambda	
+fixed point	ponto fixo	
+recursion	recursão	
+primitive recursion	recursão primitiva	
+transfinite induction	indução transfinita	
+transfinite recursion	recursão transfinita	
+ordinal	ordinal	
+successor ordinal	ordinal sucessor	
+limit ordinal	ordinal limite	
+zero	zero	
+addition	adição	
+multiplication	multiplicação	
+exponentiation	exponenciação	
+arithmetic	aritmética	
+Peano arithmetic	aritmética de Peano	
+Presburger arithmetic	aritmética de Presburger	
+omega	ômega	
+aleph-zero	aleph zero	
+continuum hypothesis	hipótese do contínuo	
+generalized continuum hypothesis	hipótese generalizada do contínuo	
+axiom of choice	axioma da escolha	
+axiom of extensionality	axioma da extensionalidade	
+axiom of union	axioma da união	
+axiom of infinity	axioma do infinito	
+quantifier	quantificador	
+about	sobre	
+after	depois	
+application	aplicação	
+arbitrary	arbitrário	
+argument	argumento	
+arguments	argumentos	
+arithmetical	aritméticas	
+assignments	atribuições de variáveis	
+assumptions	hipóteses	assumption = hipótese
+atomic	atômicas	
+axiomatic	axiomáticos	
+axiomatic method	método axiomático	
+begriffsschrift	begriffsschrift	
+behavior	comportamento	
+black box	caixa preta	
+bound	ligada	
+bracketless terms	termos sem colchetes	
+ceiling	teto	
+characterize	caracterizam	
+children	filhos	
+computes	computa	
+concatenation	concatenação	
+conclusion	conclusão	
+configurations	configurações	
+connected	conexa	
+correct	correto	
+decidable	decidível	
+definiendum	definiendum	
+definiens	definiens	
+definitions	definições	
+depth	profundidade	
+diagonal method	método diagonal	
+difference	diferença	
+difficult	difícil	
+directed graphs	grafos direcionados	
+disciplined	disciplinada	
+divisibility without remainder	divisibilidade sem resto	
+double-negation translation	tradução de dupla negação	
+doubler	duplicador	
+edges	arestas	
+elements	elementos	
+encodes	codifica	
+even	par	
+explicit definition	definição explícita	
+express	expressar	
+expresses	expressa	
+finite strings	cadeias finitas	
+forall x	forall x	
+formation sequence	sequência de formação	
+formula formation sequences	sequências de formação de fórmulas	
+function	função	
+graphs	grafos	
+halts	para	
+hypotheses	hipóteses	
+identify	identificar	
+impredicative	impredicativo	
+improper	imprópria	
+index	índice	
+indices	índices	
+induction basis	base da indução	
+induction schema	esquema de indução	
+infinite binary tree	árvore binária infinita	
+infinitesimal	infinitesimal	
+initial state	estado inicial	
+input	entrada	
+instruction set	conjunto de instruções	
+irrational	irracional	
+left inverse	inversa à esquerda	
+length	comprimento	
+logical	lógicas	
+logical truths	verdades lógicas	
+main operator	operador principal	
+mathematical	matemática	
+members	membros	
+mereology	mereologia	
+might	pode	
+monotonicity	monotonicidade	
+naive comprehension scheme	esquema de compreensão ingênuo	
+noetherian	noetherianas	
+noetherian induction	indução noetheriana	
+non-deterministic	não determinística	
+non-logical symbols	símbolos não lógicos	
+non-self-membered	não automembro	sem hífen (self-membered = automembro)
+nonlogical	não lógicos	
+numeral	numeral	
+occurrence	ocorrência	
+order relation	relação de ordem	
+ordered pairs	pares ordenados	
+output	saída	
+pair	par	
+pairing functions	funções de emparelhamento	
+parthood	parte	
+parthood structure	estrutura de parte	
+perfect	perfeito	
+premises	premissas	
+proof	prova	
+quite	muito bem	
+quotient	quociente	
+range	imagem	
+reducing	reduzir	
+reduction	redução	
+reflexive closure	fecho reflexivo	
+reflexive transitive closure	fecho reflexivo transitivo	
+reflexivity	reflexividade	
+reject	rejeição	
+relative product	produto relativo	
+representatives	representantes	
+require	exige	
+right inverse	inversa à direita	
+satisfiability	satisfatibilidade	
+satisfied	satisfeita	
+satisfies	satisfaz	
+saturated	saturado	
+semantic	semânticas	
+sequents	sequentes	
+set	conjunto	
+sets	conjuntos	
+specific	específicos	
+specify	especificamos	
+squares	quadrados	
+standard	padrão	
+standard language	linguagem padrão	
+state diagrams	diagramas de estado	
+states	estados	
+strategy	estratégia	
+strings	cadeias	
+substituting	substituir	
+subtree	subárvore	
+term formation sequences	sequências de formação de termos	
+theorem	teorema	
+type	tipo	
+undefined	indefinido	
+unique reading	leitura única	
+universal relation	relação universal	
+value	valor	
+verifies	verifica	
+vertices	vértices	
+word	palavra	
+premise sequent	sequente de premissa	paralelo de «sequente de conclusão»
+self-membered	automembro	sem hífen; non-self-membered = não automembro
+substitutability of identicals	substituibilidade dos idênticos	forma única nos três sistemas de prova
+cumulative-iterative	cumulativo-iterativa	adjetivo composto: o primeiro elemento não varia, o segundo concorda com o nome
+quantifier-free	livre de quantificadores	cut-free continua «sem corte» (linha própria)
+high school	ensino médio	léxico do Brasil; secondary school também «ensino médio»
+discharge label	rótulo de descarga	substantivo
+constant	constante	palavra solta, fora do token !!{constant}
+propositional constant	constante proposicional	
+assignments	atribuições	forma curta, onde o inglês não diz «variable»; «variable assignments» = «atribuições de variáveis»
+by recursion	recursivamente	
+back and forth	de ida e volta	advérbio, sentido corrente
+bottom, top	bottom, top	nomes de ⊥ e ⊤: ficam, como falsum e verum
+reductio ad absurdum	reductio ad absurdum	fica em latim, em itálico; «reductio» sozinho = «redução ao absurdo»
+\Cut	Corte	rótulo de regra dentro de fórmula
+relation on A	relação sobre A	forma única no texto (não «em A» nem «num conjunto A»)
+levels of infinity	níveis de infinito	também nos resumos («nível de infinito»)

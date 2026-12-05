@@ -1,0 +1,144 @@
+{
+  "_comment": "Brazilian Portuguese. Every word below was read in the translated PDFs (headings, cross-reference links, footers, footnotes) with learn-labels and reviewed.",
+  "code": "pt-BR",
+  "name": "Português (Brasil)",
+  "labels": {
+    "part": [
+      "Parte"
+    ],
+    "chapter": [
+      "Capítulo",
+      "Capítulos"
+    ],
+    "appendix": [
+      "Apêndice",
+      "Apêndices"
+    ],
+    "section": [
+      "Seção",
+      "Seções"
+    ],
+    "defn": [
+      "Definição"
+    ],
+    "thm": [
+      "Teorema"
+    ],
+    "prop": [
+      "Proposição",
+      "Proposições"
+    ],
+    "lem": [
+      "Lema",
+      "Lemas"
+    ],
+    "cor": [
+      "Corolário",
+      "Corolários"
+    ],
+    "ex": [
+      "Exemplo"
+    ],
+    "probd": [
+      "Problema",
+      "PROBLEMA"
+    ],
+    "rem": [
+      "Observação"
+    ],
+    "conv": [
+      "Convenção"
+    ],
+    "proof": [
+      "Prova",
+      "Esboço"
+    ],
+    "figure": [
+      "Figura",
+      "Fig."
+    ],
+    "table": [
+      "Tabela"
+    ],
+    "equation": [
+      "Eq."
+    ]
+  },
+  "words": {
+    "contents": [
+      "Sumário"
+    ],
+    "bibliography": [
+      "Bibliografia"
+    ],
+    "problems": [
+      "Problemas"
+    ],
+    "further_reading": [
+      "Leitura Complementar"
+    ]
+  },
+  "translator_note_markers": [
+    "(N. do T.)"
+  ],
+  "footer_labels": [
+    "Versão"
+  ],
+  "_residue_words": "Source-language (English) marker words: the 120 most frequent words written in lowercase in the English PDFs that are rare in the translations, common to the complete text, SLC, IL and SPT. Used by inspect only.",
+  "residue_words": ["about", "all", "also", "and", "any", "are", "assumption", "assumptions", "axiom", "be", "both", "branch", "but", "by", "called", "can", "closed", "consistent", "contains", "defined", "definition", "does", "each", "either", "element", "elements", "every", "fact", "finite", "first", "following", "follows", "form", "formula", "formulas", "from", "function", "given", "has", "have", "hypothesis", "if", "iff", "in", "induction", "inference", "instance", "is", "it", "its", "just", "language", "last", "let", "like", "more", "must", "not", "now", "number", "numbers", "of", "on", "one", "only", "or", "other", "our", "out", "proof", "relation", "result", "rule", "rules", "same", "satisfiable", "say", "sentence", "sentences", "sequence", "sequent", "set", "sets", "show", "since", "so", "some", "structure", "such", "suppose", "symbol", "symbols", "terms", "than", "that", "the", "then", "theorem", "there", "these", "they", "this", "to", "true", "two", "us", "using", "valid", "variable", "was", "way", "we", "what", "when", "where", "which", "will", "with", "would", "you"],
+  "_repeated_words_allowed": "Words correctly written twice in a row in this language (a conjunction followed by the reflexive pronoun of the same form).",
+  "repeated_words_allowed": [
+    "se"
+  ],
+  "_numbers": "Numbers spelt out (leaving out the words for 'one', which are also articles) and words after which a Roman numeral is a number (a century).",
+  "numbers": {
+    "words": {
+      "0": ["zero", "zerária", "zerário"], "1": ["unária", "unário", "monádico", "monádica"],
+      "2": ["dois", "duas", "segundo", "segunda", "binária", "binário", "diádico", "diádica"],
+      "3": ["três", "terceiro", "terceira", "ternária", "ternário"],
+      "4": ["quatro", "quarto", "quarta"], "5": ["cinco", "quinto", "quinta"], "6": ["seis", "sexto", "sexta"],
+      "7": ["sete", "sétimo", "sétima"], "8": ["oito", "oitavo", "oitava"], "9": ["nove", "nono", "nona"],
+      "10": ["dez", "décimo", "décima"], "11": ["onze"], "12": ["doze"]
+    },
+    "roman_after": ["século", "séculos"]
+  },
+  "_abbreviations": "Abbreviations ending in a period that do not end a sentence.",
+  "abbreviations": ["p.ex.", "i.e.", "cf.", "etc.", "Fig.", "Sr.", "Sra.", "Dr.", "pp.", "org.", "orgs.", "vol.", "ed.", "cap."],
+  "_inflection": "Two words are forms of one word when they share a stem: the word minus one of these endings, at least min_stem characters long (glossary matching). The endings cover plural and gender and the regular verb endings (present, past, imperfect, future, conditional, subjunctive, personal infinitive, gerund, participle, infinitive before a clitic pronoun). irregular: forms the endings cannot reach, each mapped to a stem shared with the other forms of its word (irregular verbs, verbs whose stem is shorter than min_stem, spelling changes before e).",
+  "inflection": {
+    "suffixes": ["s", "es", "a", "as", "o", "os", "m", "ns", "ão", "ões", "ãos", "ães", "l", "al", "ais", "el", "eis", "is", "e", "r", "ar", "er", "ir", "am", "em", "amos", "emos", "imos", "ando", "endo", "indo", "ado", "ada", "ados", "adas", "ido", "ida", "idos", "idas",
+                 "ei", "ou", "aram", "eram", "iram", "eu", "iu",
+                 "ava", "avam", "ávamos", "íamos",
+                 "arei", "ará", "arão", "aremos", "erei", "erá", "erão", "eremos", "irei", "irá", "irão", "iremos",
+                 "aria", "ariam", "aríamos", "eria", "eriam", "eríamos", "iria", "iriam", "iríamos",
+                 "asse", "assem", "ássemos", "esse", "essem", "êssemos", "isse", "issem", "íssemos",
+                 "armos", "ermos", "irmos", "arem", "erem", "irem",
+                 "á", "ê", "í"],
+    "min_stem": 4,
+    "irregular": {
+      "suponha": "supor", "suponhas": "supor", "suponhamos": "supor", "suponham": "supor", "suponho": "supor",
+      "supomos": "supor", "supõe": "supor", "supõem": "supor", "supondo": "supor", "suposto": "supor",
+      "suposta": "supor", "supostos": "supor", "supostas": "supor", "supunha": "supor", "supúnhamos": "supor",
+      "supôs": "supor", "supusermos": "supor", "supuser": "supor", "supusesse": "supor", "supuséssemos": "supor",
+      "uso": "us", "usos": "us", "usar": "us", "usa": "us", "usas": "us", "usam": "us", "usamos": "us",
+      "usando": "us", "usado": "us", "usada": "us", "usados": "us", "usadas": "us", "use": "us", "usem": "us",
+      "usemos": "us", "usará": "us", "usarão": "us", "usaremos": "us", "usaria": "us", "usariam": "us",
+      "usaríamos": "us", "usou": "us", "usaram": "us", "usava": "us", "usavam": "us", "usávamos": "us",
+      "usá": "us", "usasse": "us", "usassem": "us", "usarmos": "us", "usarem": "us", "usei": "us",
+      "pode": "pod", "podem": "pod", "podemos": "pod", "poder": "pod", "poderia": "pod", "poderiam": "pod",
+      "poderíamos": "pod", "poderá": "pod", "poderão": "pod", "poderemos": "pod", "podia": "pod", "podiam": "pod",
+      "podíamos": "pod", "pôde": "pod", "puderam": "pod", "possa": "pod", "possas": "pod", "possam": "pod",
+      "possamos": "pod", "puder": "pod", "pudermos": "pod", "puderem": "pod", "pudesse": "pod", "pudessem": "pod",
+      "pudéssemos": "pod", "podendo": "pod", "podido": "pod",
+      "satisfaça": "satisfaz", "satisfaçam": "satisfaz", "satisfaçamos": "satisfaz", "satisfeito": "satisfaz",
+      "satisfeita": "satisfaz", "satisfeitos": "satisfaz", "satisfeitas": "satisfaz", "satisfará": "satisfaz",
+      "satisfarão": "satisfaz", "satisfaria": "satisfaz", "satisfariam": "satisfaz", "satisfez": "satisfaz",
+      "satisfizer": "satisfaz", "satisfizerem": "satisfaz", "satisfizesse": "satisfaz",
+      "exija": "exig", "exijam": "exig", "exijamos": "exig",
+      "verifique": "verific", "verifiquem": "verific", "verifiquemos": "verific",
+      "codifique": "codific", "codifiquem": "codific", "identifique": "identific", "identifiquem": "identific",
+      "justifique": "justific", "justifiquem": "justific", "descarregue": "descarreg", "descarreguem": "descarreg",
+      "tais": "tal", "pares": "par"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_comment": "English, the source language of the Open Logic Text. Words as printed in the PDFs (headings, cross-reference links, footers).",
+  "code": "en",
+  "name": "English",
+  "labels": {
+    "part": ["Part", "Parts"],
+    "chapter": ["Chapter", "Chapters"],
+    "appendix": ["Appendix", "Appendices"],
+    "section": ["Section", "Sections"],
+    "defn": ["Definition", "Definitions"],
+    "thm": ["Theorem", "Theorems"],
+    "prop": ["Proposition", "Propositions"],
+    "lem": ["Lemma", "Lemmas", "Lemmata"],
+    "cor": ["Corollary", "Corollaries"],
+    "ex": ["Example", "Examples"],
+    "probd": ["Problem", "Problems", "PROBLEM"],
+    "rem": ["Remark", "Remarks"],
+    "conv": ["Convention", "Conventions"],
+    "proof": ["Proof"],
+    "figure": ["Figure", "Figures", "Fig."],
+    "table": ["Table", "Tables"],
+    "equation": ["Eq."]
+  },
+  "words": {
+    "contents": ["Contents"],
+    "bibliography": ["Bibliography"],
+    "problems": ["Problems"],
+    "further_reading": ["Further Reading"]
+  },
+  "translator_note_markers": [],
+  "footer_labels": ["Release"],
+  "_residue_words": "Not needed for the source language.",
+  "residue_words": [],
+  "_numbers": "Numbers spelt out (not 'one': also a pronoun) and words after which a Roman numeral is a number.",
+  "numbers": {
+    "words": {
+      "0": ["zero", "nullary"], "1": ["unary", "monadic"], "2": ["two", "second", "binary", "dyadic"], "3": ["three", "third", "ternary"], "4": ["four", "fourth"],
+      "5": ["five", "fifth"], "6": ["six", "sixth"], "7": ["seven", "seventh"], "8": ["eight", "eighth"],
+      "9": ["nine", "ninth"], "10": ["ten", "tenth"], "11": ["eleven", "eleventh"], "12": ["twelve", "twelfth"],
+      "13": ["thirteenth"], "14": ["fourteenth"], "15": ["fifteenth"], "16": ["sixteenth"],
+      "17": ["seventeenth"], "18": ["eighteenth"], "19": ["nineteenth"], "20": ["twenty", "twentieth"],
+      "21": ["twenty-first"]
+    },
+    "roman_after": []
+  },
+  "_abbreviations": "Abbreviations ending in a period that do not end a sentence.",
+  "abbreviations":["e.g.", "i.e.", "cf.", "etc.", "vs.", "resp.", "Fig.", "Dr.", "Mr.", "St.", "pp.", "ed.", "eds.", "vol."],
+  "_inflection": "Two words are forms of one word when they share a stem: the word minus one of these endings, at least min_stem characters long (glossary matching).",
+  "inflection": {"suffixes": ["s", "es", "ies", "y"], "min_stem": 3}
+}

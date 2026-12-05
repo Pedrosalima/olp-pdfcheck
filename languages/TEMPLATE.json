@@ -1,0 +1,62 @@
+{
+  "_comment": "Template of a language file. Copy it, fill it in, and pass it with --tgt-lang (or --lang). Keys starting with '_' are comments and are ignored. Run 'learn-labels' to get a first proposal read from your PDF.",
+
+  "_code": "Language code (required), e.g. 'fr', 'es', 'pt-BR'.",
+  "code": "xx",
+
+  "_name": "Human-readable name of the language.",
+  "name": "",
+
+  "_labels": "For every destination type, the words printed in front of the number: in headings ('Theorem 4.12', 'Appendix A') and in cross-references ('Theorems 4.1 and 4.2'). Singular first, then plural and abbreviations. Matching ignores case. Types not listed are not checked.",
+  "labels": {
+    "part": ["", ""],
+    "chapter": ["", ""],
+    "appendix": ["", ""],
+    "section": ["", ""],
+    "defn": ["", ""],
+    "thm": ["", ""],
+    "prop": ["", ""],
+    "lem": ["", ""],
+    "cor": ["", ""],
+    "ex": ["", ""],
+    "probd": ["", ""],
+    "rem": [""],
+    "conv": [""],
+    "proof": [""],
+    "figure": [""],
+    "table": [""],
+    "equation": [""]
+  },
+
+  "_words": "Fixed titles, by role: the table of contents, the bibliography, the problem sections, the further-reading sections.",
+  "words": {
+    "contents": [""],
+    "bibliography": [""],
+    "problems": [""],
+    "further_reading": [""]
+  },
+
+  "_translator_note_markers": "Text that marks a footnote added by the translator, e.g. '(Translator's note)'. Leave empty for the source language.",
+  "translator_note_markers": [],
+
+  "_footer_labels": "First word of the running footer that carries the version, e.g. 'Release'.",
+  "footer_labels": [],
+
+  "_residue_words": "Optional: words of the source language that should not appear in this language's PDF (used by 'inspect'; 'compare' learns its marker words from the two PDFs).",
+  "residue_words": [],
+
+  "_repeated_words_allowed": "Optional: words that the language correctly writes twice in a row (e.g. a reflexive pronoun after a conjunction of the same form); the repeated-word check does not report them.",
+  "repeated_words_allowed": [],
+
+  "_numbers": "Optional conventions for writing numbers. 'words': for a number, the words that spell it out (a number in digits on one side and spelt out on the other is then not reported); leave out words that are also common articles or pronouns. 'roman_after': words after which a Roman numeral is a number (e.g. a century written 'XVII'). Decimal and thousands separators need no setting: '.' and ',' between digits compare equal.",
+  "numbers": {
+    "words": {"2": [""], "3": [""]},
+    "roman_after": []
+  },
+
+  "_abbreviations": "Optional: abbreviations ending in a period that do not end a sentence, e.g. 'e.g.'. More are learned from the PDF itself.",
+  "abbreviations": [],
+
+  "_inflection": "Optional, for glossary matching: two words are forms of one word when they share a stem (the word minus one of the suffixes, at least min_stem characters long), e.g. {\"suffixes\": [\"s\", \"es\"], \"min_stem\": 3}. Forms the suffixes do not reach (irregular verbs, plurals) go in \"irregular\": a word mapped to a stem, or to a list of words whose regular stems it shares, e.g. {\"irregular\": {\"went\": [\"go\"], \"children\": \"child\"}}.",
+  "inflection": {}
+}

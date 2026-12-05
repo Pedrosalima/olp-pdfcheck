@@ -1,0 +1,193 @@
+% Sample source document for the end-to-end test of olp-pdfcheck.
+% Build: pdflatex sample-en.tex (three times).
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{etoolbox}
+\usepackage{aliascnt}
+\usepackage[hypertexnames=false]{hyperref}
+
+\pagestyle{headings}
+
+\theoremstyle{definition}
+\newtheorem{defn}{Definition}[chapter]
+\newaliascnt{thm}{defn}
+\newtheorem{thm}[thm]{Theorem}
+\aliascntresetthe{thm}
+\newaliascnt{prop}{defn}
+\newtheorem{prop}[prop]{Proposition}
+\aliascntresetthe{prop}
+\newaliascnt{ex}{defn}
+\newtheorem{ex}[ex]{Example}
+\aliascntresetthe{ex}
+
+% every proof gets a named destination proof.<n>
+\newcounter{proof}
+\AtBeginEnvironment{proof}{\refstepcounter{proof}}
+
+% the bibliography is a section of the last chapter (keeps the sample short)
+% and leaves the running head alone
+\makeatletter
+\patchcmd{\thebibliography}{\chapter*}{\section*}{}{}
+\patchcmd{\thebibliography}{\@mkboth}{\@gobbletwo}{}{}
+\makeatother
+
+\begin{document}
+
+\chapter{Sets}
+
+This chapter introduces the basic notions of the theory of sets that are
+used in the rest of these notes.\footnote{The notation follows the usual
+conventions of the field.}
+
+\section{Elements and subsets}
+
+A set is a collection of objects, which are called the elements of the
+set. We write $a \in A$ to say that the object $a$ is an element of the set
+$A$, and $a \notin A$ to say that it is not. Two sets are equal if and only
+if they have the same elements; this is the principle of extensionality
+\cite{Doe1990}.
+
+\begin{defn}[Subset]
+A set $A$ is a subset of a set $B$, written $A \subseteq B$, if every
+element of $A$ is also an element of $B$. The empty set $\emptyset$ is the
+set that has no elements.
+\end{defn}
+
+\begin{ex}
+The set $\{1, 2, 3\}$ has 3 elements and 8 subsets: the empty set, the 3
+sets with one element, the 3 sets with two elements, and the set itself.
+\end{ex}
+
+\begin{prop}\label{prop:empty}
+For every set $A$, we have $\emptyset \subseteq A$ and $A \subseteq A$.
+\end{prop}
+
+\begin{proof}
+Every element of $\emptyset$ is an element of $A$, since there is no
+element of $\emptyset$ at all. For the second claim, note that every
+element of $A$ is an element of $A$.
+\end{proof}
+
+\section{Operations on sets}
+
+The union and the intersection of two sets are the most common ways of
+building a new set from given ones. They are defined in terms of the
+logical connectives $\lor$ and $\land$.
+
+\begin{defn}[Union and intersection]
+Let $A$ and $B$ be sets. The union and the intersection of $A$ and $B$ are
+the sets
+\begin{align}
+A \cup B &= \{x : x \in A \lor x \in B\}, \label{eq:union}\\
+A \cap B &= \{x : x \in A \land x \in B\}. \label{eq:inter}
+\end{align}
+\end{defn}
+
+\begin{thm}[De Morgan]\label{thm:demorgan}
+For all sets $A$, $B$ and $C$, we have
+$C \setminus (A \cup B) = (C \setminus A) \cap (C \setminus B)$.
+\end{thm}
+
+\begin{proof}
+Let $x$ be an element of $C$. Then $x \notin A \cup B$ if and only if
+$x \notin A$ and $x \notin B$, by the definition of the union
+in~\eqref{eq:union}. Hence $x$ is in the set on the left if and only if it
+is in the set on the right.
+\end{proof}
+
+\begin{figure}[h]
+\centering
+\fbox{$A \cap B \subseteq A \subseteq A \cup B$}
+\caption{The intersection and the union of two sets.}
+\label{fig:inclusions}
+\end{figure}
+
+\begin{ex}\label{ex:union}
+If $A = \{1, 2\}$ and $B = \{2, 3\}$, then $A \cup B = \{1, 2, 3\}$ and
+$A \cap B = \{2\}$. The two sets share exactly one element.
+\end{ex}
+
+\chapter{Natural numbers}
+
+The natural numbers are the numbers $0, 1, 2, \dots$ that are used to count
+the elements of finite sets.
+
+\section{Induction}
+
+\begin{defn}
+A set $X$ of natural numbers is inductive if $0 \in X$ and, for every
+natural number $n$, $n \in X$ implies $n + 1 \in X$.
+\end{defn}
+
+\begin{thm}[Induction]\label{thm:induction}
+Every inductive set of natural numbers is the set $\mathbb{N}$ of all
+natural numbers.
+\end{thm}
+
+\begin{proof}
+This is one of the basic properties of the natural numbers; a proof from
+the axioms of the theory of sets is given in \cite{Roe2001}.
+\end{proof}
+
+A proof by induction of a claim about every natural number $n$ has two
+parts:
+\begin{enumerate}
+\item the base case, a proof of the claim for $n = 0$;
+\item the inductive step, a proof of the claim for $n + 1$ from the claim
+for $n$.
+\end{enumerate}
+
+\begin{ex}\label{ex:sum}
+For every natural number $n$,
+\begin{equation}
+0 + 1 + \dots + n = \frac{n(n+1)}{2}. \label{eq:sum}
+\end{equation}
+For $n = 0$ both sides are $0$. If the equation holds for $n$, then adding
+$n + 1$ to both sides gives
+$\frac{n(n+1)}{2} + (n + 1) = \frac{(n+1)(n+2)}{2}$, which is the equation
+for $n + 1$.
+\end{ex}
+
+\section{Functions}
+
+A function $f$ from a set $A$ to a set $B$, written $f \colon A \to B$,
+assigns to each element $x$ of $A$ exactly one element $f(x)$ of $B$.
+
+\begin{defn}[Injective]
+A function $f \colon A \to B$ is injective if $f(x) = f(y)$ implies
+$x = y$, for all elements $x$ and $y$ of $A$.
+\end{defn}
+
+\begin{prop}\label{prop:succ}
+The successor function $s \colon \mathbb{N} \to \mathbb{N}$, with
+$s(n) = n + 1$, is injective.
+\end{prop}
+
+\begin{proof}
+If $n + 1 = m + 1$, then $n = m$. This is one of the properties of the
+addition of natural numbers that follow from Theorem~\ref{thm:induction}.
+\end{proof}
+
+\section{Further remarks}
+
+The reader who wants more examples will find them in the exercises. The
+proof of each of the results above is short, and the details of the proof
+are left to the reader as an exercise.
+
+Induction is the main method of proof for claims about all the natural
+numbers.
+
+The principle of Theorem~\ref{thm:induction} is equivalent to the
+well-ordering of the natural numbers.
+
+Every set of natural numbers that has an element has a least element.
+
+\begin{thebibliography}{9}
+\bibitem{Doe1990} J. Doe. \emph{Finite Sets}. Example Press, 1990.
+\bibitem{Roe2001} R. Roe. \emph{Induction}. Example Press, 2001.
+\end{thebibliography}
+
+\end{document}

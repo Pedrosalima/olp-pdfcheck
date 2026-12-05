@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "olp-pdfcheck"
+version = "0.4.0"
+description = "Mechanical checks of a translated Open Logic Text PDF against its source PDF"
+readme = "README.md"
+authors = [{ name = "Pedro Sá de Lima" }]
+requires-python = ">=3.9"
+dependencies = ["pypdf>=6.9"]
+
+[project.scripts]
+olp-pdfcheck = "olp_pdfcheck.cli:main"
+
+[tool.setuptools]
+packages = ["olp_pdfcheck", "olp_pdfcheck.checks", "olp_pdfcheck.profiles", "olp_pdfcheck.languages"]
+
+[tool.setuptools.package-dir]
+"olp_pdfcheck.profiles" = "profiles"
+"olp_pdfcheck.languages" = "languages"
+
+[tool.setuptools.package-data]
+"olp_pdfcheck.profiles" = ["*.json"]
+"olp_pdfcheck.languages" = ["*.json"]

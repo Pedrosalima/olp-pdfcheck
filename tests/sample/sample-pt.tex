@@ -1,0 +1,211 @@
+% Sample translated document for the end-to-end test of olp-pdfcheck.
+% It has seeded defects (see README.md in this folder).
+% Build: pdflatex sample-pt.tex (three times).
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{etoolbox}
+\usepackage{aliascnt}
+\usepackage[hypertexnames=false]{hyperref}
+
+\pagestyle{headings}
+\renewcommand{\chaptername}{Capítulo}
+\renewcommand{\figurename}{Figura}
+\renewcommand{\bibname}{Bibliografia}
+\renewcommand{\proofname}{Prova}
+
+\theoremstyle{definition}
+\newtheorem{defn}{Definição}[chapter]
+\newaliascnt{thm}{defn}
+\newtheorem{thm}[thm]{Teorema}
+\aliascntresetthe{thm}
+\newaliascnt{prop}{defn}
+\newtheorem{prop}[prop]{Proposição}
+\aliascntresetthe{prop}
+\newaliascnt{ex}{defn}
+\newtheorem{ex}[ex]{Exemplo}
+\aliascntresetthe{ex}
+
+% every proof gets a named destination proof.<n>
+\newcounter{proof}
+\AtBeginEnvironment{proof}{\refstepcounter{proof}}
+
+% the bibliography is a section of the last chapter (keeps the sample short)
+% and leaves the running head alone
+\makeatletter
+\patchcmd{\thebibliography}{\chapter*}{\section*}{}{}
+\patchcmd{\thebibliography}{\@mkboth}{\@gobbletwo}{}{}
+\makeatother
+
+\begin{document}
+
+\chapter{Conjuntos}
+
+Este capítulo apresenta as noções básicas da teoria dos conjuntos que são
+usadas no resto destas notas.\footnote{A notação segue as convenções
+habituais da área.}
+
+\section{Elementos e subconjuntos}
+
+% seeded: the citation of the source is missing
+Um conjunto é uma coleção de objetos, que são chamados de elementos do
+conjunto. Escrevemos $a \in A$ para dizer que o objeto $a$ é um elemento do
+conjunto $A$, e $a \notin A$ para dizer que não é. Dois conjuntos são
+iguais se e somente se têm os mesmos elementos; este é o princípio da
+extensionalidade.
+
+\begin{defn}[Subconjunto]
+Um conjunto $A$ é um subconjunto de um conjunto $B$, escrito
+$A \subseteq B$, se todo elemento de $A$ também é um elemento de $B$. O
+conjunto vazio $\emptyset$ é o conjunto que não tem elementos.
+\end{defn}
+
+% seeded: 9 instead of 8
+\begin{ex}
+O conjunto $\{1, 2, 3\}$ tem 3 elementos e 9 subconjuntos: o conjunto
+vazio, os 3 conjuntos com um elemento, os 3 conjuntos com dois elementos e
+o próprio conjunto.
+\end{ex}
+
+\begin{prop}\label{prop:empty}
+Para todo conjunto $A$, temos $\emptyset \subseteq A$ e $A \subseteq A$.
+\end{prop}
+
+\begin{proof}
+Todo elemento de $\emptyset$ é um elemento de $A$, já que não há nenhum
+elemento de $\emptyset$. Para a segunda afirmação, note que todo elemento
+de $A$ é um elemento de $A$.
+\end{proof}
+
+\section{Operações com conjuntos}
+
+A união e a interseção de dois conjuntos são as maneiras mais comuns de
+construir um conjunto novo a partir de conjuntos dados. Elas são definidas
+por meio dos conectivos lógicos $\lor$ e $\land$.
+
+\begin{defn}[União e interseção]
+Sejam $A$ e $B$ conjuntos. A união e a interseção de $A$ e $B$ são os
+conjuntos
+\begin{align}
+A \cup B &= \{x : x \in A \lor x \in B\}, \label{eq:union}\\
+A \cap B &= \{x : x \in A \land x \in B\}. \label{eq:inter}
+\end{align}
+\end{defn}
+
+% seeded: the second intersection became a union
+\begin{thm}[De Morgan]\label{thm:demorgan}
+Para quaisquer conjuntos $A$, $B$ e $C$, temos
+$C \setminus (A \cup B) = (C \setminus A) \cup (C \setminus B)$.
+\end{thm}
+
+\begin{proof}
+Seja $x$ um elemento de $C$. Então $x \notin A \cup B$ se e somente se
+$x \notin A$ e $x \notin B$, pela definição da união
+em~\eqref{eq:union}. Portanto, $x$ está no conjunto da esquerda se e
+somente se está no conjunto da direita.
+\end{proof}
+
+\begin{figure}[h]
+\centering
+\fbox{$A \cap B \subseteq A \subseteq A \cup B$}
+\caption{A interseção e a união de dois conjuntos.}
+\label{fig:inclusions}
+\end{figure}
+
+% seeded: the last example of the chapter is missing
+
+\chapter{Números naturais}
+
+Os números naturais são os números $0, 1, 2, \dots$ que são usados para
+contar os elementos de conjuntos finitos.
+
+\section{Indução}
+
+\begin{defn}
+Um conjunto $X$ de números naturais é indutivo se $0 \in X$ e, para todo
+número natural $n$, $n \in X$ implica $n + 1 \in X$.
+\end{defn}
+
+\begin{thm}[Indução]\label{thm:induction}
+% seeded: an image painted over the text of the statement
+\pdfliteral{q 150 0 0 30 0 -20 cm BI /W 1 /H 1 /CS /G /BPC 8 /F /AHx ID C0> EI Q}%
+Todo conjunto indutivo de números naturais é o conjunto $\mathbb{N}$ de
+todos os números naturais.
+\end{thm}
+
+\begin{proof}
+Esta é uma das propriedades básicas dos números naturais; uma prova a
+partir dos axiomas da teoria dos conjuntos é dada em \cite{Roe2001}.
+\end{proof}
+
+Uma prova por indução de uma afirmação sobre todo número natural $n$ tem
+duas partes:
+\begin{enumerate}
+\item o caso base, uma prova da afirmação para $n = 0$;
+\item o passo indutivo, uma prova da afirmação para $n + 1$ a partir da
+afirmação para $n$.
+\end{enumerate}
+
+\begin{ex}\label{ex:sum}
+Para todo número natural $n$,
+\begin{equation}
+0 + 1 + \dots + n = \frac{n(n+1)}{2}. \label{eq:sum}
+\end{equation}
+Para $n = 0$, os dois lados valem $0$. Se a equação vale para $n$, então
+somar $n + 1$ aos dois lados dá
+$\frac{n(n+1)}{2} + (n + 1) = \frac{(n+1)(n+2)}{2}$, que é a equação
+para $n + 1$.
+\end{ex}
+
+\section{Funções}
+
+Uma função $f$ de um conjunto $A$ para um conjunto $B$, escrita
+$f \colon A \to B$, atribui a cada elemento $x$ de $A$ exatamente um
+elemento $f(x)$ de $B$.
+
+% seeded: a translator's note
+\begin{defn}[Injetora]
+Uma função $f \colon A \to B$ é injetora\footnote{Também se diz
+\emph{injetiva}. (N. do T.)} se $f(x) = f(y)$ implica $x = y$, para
+quaisquer elementos $x$ e $y$ de $A$.
+\end{defn}
+
+% seeded: a word outside the glossary ("aplicação" for "function")
+\begin{prop}\label{prop:succ}
+A aplicação sucessor $s \colon \mathbb{N} \to \mathbb{N}$, com
+$s(n) = n + 1$, é injetora.
+\end{prop}
+
+% seeded: the cross-reference points to another target
+\begin{proof}
+Se $n + 1 = m + 1$, então $n = m$. Esta é uma das propriedades da adição
+de números naturais que decorrem da Proposição~\ref{prop:empty}.
+\end{proof}
+
+\section{Observações finais}
+
+% seeded: a sentence left in the source language
+O leitor que quiser mais exemplos vai encontrá-los nos exercícios. The
+proof of each of the results above is short, and the details of the proof
+are left to the reader as an exercise.
+
+% seeded: a repeated word
+A indução é o principal método de de prova para afirmações sobre todos os
+números naturais.
+
+% seeded: an unresolved reference
+O princípio do Teorema~\ref{thm:wellorder} é equivalente à boa ordenação
+dos números naturais.
+
+% seeded: raw markup printed in the text
+Todo !!\{conjunto\} de números naturais que tem um elemento tem um menor
+elemento.
+
+\begin{thebibliography}{9}
+\bibitem{Doe1990} J. Doe. \emph{Finite Sets}. Example Press, 1990.
+\bibitem{Roe2001} R. Roe. \emph{Induction}. Example Press, 2001.
+\end{thebibliography}
+
+\end{document}
