@@ -161,7 +161,7 @@ they are harmless.
 the checks named run, whether or not they are on by default.
 
 **Cache.** Extracting the text, destinations and links of a long PDF takes
-a while (some 15 s for a PDF of about 1100 pages). The result is
+a while (some 10 to 11 s for a PDF of about 1100 pages). The result is
 kept as gzip-compressed JSON, named by the SHA-256 of the PDF and the
 version of the extractor, in `--cache-dir`, else in the folder named by
 `OLP_PDFCHECK_CACHE`, else in `~/.cache/olp-pdfcheck`. A second run on the
@@ -382,7 +382,7 @@ a function named by a numeral followed by that numeral, a noun followed by
 the same word as a verb). `book-only-block` is low because it is
 information (a book has material of its own), not a difference.
 
-Types whose findings judged were all real (samples of up to 30 findings
+Types whose findings judged were all real (samples of up to 31 findings
 per type and side): `overfull-line`, `toc-overflow`,
 `duplicate-paragraph-distant`, `outline-heading-mismatch`,
 `running-head-wrapped`, `running-head-mismatch`, `stranded-heading`,
@@ -391,7 +391,7 @@ per type and side): `overfull-line`, `toc-overflow`,
 50 of 60 (the kinds of false findings are listed under "What it does not
 detect"); `book-only-paragraph` 90 %, `book-only-block` 83 %.
 `image-over-text` found the one case known on the PDFs measured and
-nothing else. The other types had no findings on the PDFs measured; they
+nothing else. The other types had few findings or none on the PDFs measured; they
 are covered by the synthetic tests and the sample.
 
 "Real" means that the difference or the defect exists in the PDFs, not
@@ -507,12 +507,12 @@ PDF without structural destinations is refused with a message. The keys
 The tool sees what the PDFs print and where. Some limits come from that,
 others from choices made to keep the findings mostly real. The detection
 rates below were measured by changing the extracted text of real
-translations at random places (several hundred cases each) and counting
+translations at random places (65 to 500 cases each) and counting
 how many changes the checks reported.
 
 The detection rates for formulas, cross-references and citations, and the
 proportions of real findings given under [Checks](#checks), were measured
-with version 0.2. The rules changed since then (repeated replacements
+with versions 0.1 and 0.2. The rules changed since then (repeated replacements
 reported in every block, running heads on two lines, the line where a
 block starts, the glossary rules, the grouping of overfull lines) were
 tested on the cases that prompted them, but the rates and proportions were
@@ -633,7 +633,7 @@ paragraphs (one word changed), paragraphs under 12 words and sentences
 under 5 words are not compared. Overflows smaller than the thresholds are
 not reported; drawings set outside the text block on purpose are. The
 amount of an overflow is computed from the boxes `pdftohtml` reports and
-can differ by a few points (up to about 8 pt was seen) from a measurement
+can differ by a few points (up to about 11 pt was seen) from a measurement
 made with another program. A running head on two lines whose second line
 holds only math is read as body text. The entries of the table of contents
 are checked for overflow but are not compared with the headings they
