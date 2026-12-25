@@ -16,7 +16,7 @@ What it does not do:
   the two PDFs differ in ways that can be measured, and a person decides
   whether each one is an error;
 - it does not read the LaTeX sources, and does not need them;
-- it uses no network and no language model; it is deterministic: two runs
+- it uses no network; it is deterministic: two runs
   on the same PDFs with the same settings write identical files.
 
 Contents: [Requirements and installation](#requirements-and-installation) ·
